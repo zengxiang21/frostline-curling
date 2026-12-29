@@ -1,0 +1,1 @@
+﻿{"name":"frostline-curling","private":true,"type":"module","scripts":{"serve":"node serve.ts","shots":"node tools/capture-shots.mjs","handin":"node main.ts"}}
